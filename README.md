@@ -33,4 +33,3 @@ The project includes a handy `run.sh` script that automatically compiles the Jav
    ```
 
 To exit the shell, type `exit` or press `Ctrl+C` / `Ctrl+D` (if supported depending on the terminal mode).
-# BuildYourOwnShellJava
